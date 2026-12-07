@@ -39,7 +39,7 @@ OC.L10N.register(
     "Request signature" : "Signatur anfordern",
     "Who?" : "Wer?",
     "Users or groups" : "Benutzer oder Gruppen",
-    "Impossible to get user/group/circle list" : "Es ist unmöglich diese(n) Benutzer/Gruppe/Kreis Liste zu erhalten.",
+    "Impossible to get user/group/circle list" : "Liste der Benutzer, Gruppen und Kreise konnte nicht abgerufen werden",
     "No recommendations. Start typing." : "Keine Vorschläge, beginne mit der Eingabe.",
     "Request signature with DocuSign" : "Signatur über DocuSign anfordern"
 },
