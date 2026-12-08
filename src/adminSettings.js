@@ -17,6 +17,8 @@ import AdminSettings from './components/AdminSettings.vue'
 import { linkTo } from '@nextcloud/router'
 import { getCSPNonce } from '@nextcloud/auth'
 
+import '@nextcloud/dialogs/style.css'
+
 __webpack_nonce__ = getCSPNonce() // eslint-disable-line
 __webpack_public_path__ = linkTo('integration_docusign', 'js/') // eslint-disable-line
 
