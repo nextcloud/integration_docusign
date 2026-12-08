@@ -13,7 +13,7 @@ OC.L10N.register(
     "Sign files via DocuSign Service." : "Dateien über den DocuSign-Dienst signieren.",
     "Successfully connected to DocuSign!" : "Erfolgreich mit DocuSign verbunden!",
     "OAuth access token could not be obtained:" : "OAuth-Zugriffstoken konnte nicht abgerufen werden:",
-    "DocuSign admin options saved" : "DocuSign Administrationseinstellungen gespeichert",
+    "DocuSign admin options saved" : "DocuSign-Administrationseinstellungen gespeichert",
     "Failed to save DocuSign admin options" : "DocuSign-Administrationseinstellungen konnten nicht gespeichert werden",
     "For security reasons, please enter your client credentials again" : "Geben Sie bitte aus Sicherheitsgründen Ihre Anmeldedaten erneut ein",
     "Failed to save DocuSign OAuth state" : "DocuSign OAuth-Status konnte nicht gespeichert werden",
@@ -39,7 +39,7 @@ OC.L10N.register(
     "Request signature" : "Signatur anfordern",
     "Who?" : "Wer?",
     "Users or groups" : "Benutzer oder Gruppen",
-    "Impossible to get user/group/circle list" : "Es ist nicht möglich, eine Liste der Benutzer/Gruppen/Kreise abzurufen",
+    "Impossible to get user/group/circle list" : "Liste der Benutzer, Gruppen und Kreise konnte nicht abgerufen werden",
     "No recommendations. Start typing." : "Keine Empfehlungen. Beginnen Sie mit der Eingabe.",
     "Request signature with DocuSign" : "Signatur über DocuSign anfordern"
 },

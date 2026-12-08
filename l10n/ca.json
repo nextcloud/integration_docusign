@@ -7,10 +7,13 @@
     "OAuth access token refused" : "S'ha rebutjat el testimoni d'accés d'OAuth",
     "Connected accounts" : "Comptes connectats",
     "DocuSign integration" : "Integració de DocuSign",
+    "Let users sign files via DocuSign" : "Permet als usuaris signar fitxers amb DocuSign",
+    "Sign files via DocuSign Service." : "Signeu fitxers amb el servei DocuSign.",
     "Successfully connected to DocuSign!" : "S'ha connectat correctament a DocuSign!",
     "OAuth access token could not be obtained:" : "No s'ha pogut obtenir el testimoni d'accés oAuth:",
     "DocuSign admin options saved" : "Opcions d'administració de DocuSign desades",
     "Failed to save DocuSign admin options" : "No s'han pogut desar les opcions d'administració de DocuSign",
+    "For security reasons, please enter your client credentials again" : "Per motius de seguretat, torneu a introduir les credencials del client",
     "Failed to save DocuSign OAuth state" : "No s'ha pogut desar l'estat OAuth de DocuSign",
     "DocuSign is an electronic signature solution." : "DocuSign és una solució de signatura electrònica.",
     "If you want to use DocuSign, create an application in your DocuSign \"My Apps & Keys\" developer account settings and put the client ID (integration key) and secret below." : "Si voleu utilitzar DocuSign, creeu una aplicació al vostre compte de desenvolupador de DocuSign 'Les meves aplicacions i claus' i poseu l'identificador del client (clau d'integració) i el secret a continuació.",
@@ -28,11 +31,14 @@
     "Request a signature via DocuSign" : "Sol·licitar una signatura via DocuSign",
     "Users or email addresses" : "Usuaris o adreces electròniques",
     "Nextcloud users or email addresses" : "Usuaris de Nextcloud o adreces electròniques",
+    "DocuSign workflow" : "Flux de treball de DocuSign",
     "Recipients will receive an email from DocuSign with a link to sign the document. You will be informed by email when the document has been signed by all recipients." : "Els destinataris rebran un correu electrònic de DocuSign amb un enllaç per signar el document. Se us informarà per correu electrònic quan el document hagi estat signat per tots els destinataris.",
     "Cancel" : "Cancel·la",
     "Request signature" : "Sol·licitar signatura",
     "Who?" : "Qui?",
+    "Users or groups" : "Usuaris o grups",
     "Impossible to get user/group/circle list" : "No es pot obtenir la llista d'usuari/grup/cercle",
-    "No recommendations. Start typing." : "No hi ha cap recomanació. Comenceu a escriure."
+    "No recommendations. Start typing." : "No hi ha cap recomanació. Comenceu a escriure.",
+    "Request signature with DocuSign" : "Sol·licita una signatura amb DocuSign"
 },"pluralForm" :"nplurals=2; plural=(n != 1);"
 }
