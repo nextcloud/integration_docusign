@@ -16,6 +16,7 @@ namespace OCA\DocuSign\Controller;
 
 use DateTime;
 use OCA\DocuSign\AppInfo\Application;
+use OCA\DocuSign\AuditLog\Operation;
 use OCA\DocuSign\Service\DocusignAPIService;
 use OCA\DocuSign\Service\UtilsService;
 use OCP\AppFramework\Controller;
@@ -25,6 +26,7 @@ use OCP\AppFramework\Http\Attribute\NoCSRFRequired;
 use OCP\AppFramework\Http\Attribute\PasswordConfirmationRequired;
 use OCP\AppFramework\Http\DataResponse;
 use OCP\AppFramework\Http\RedirectResponse;
+use OCP\EventDispatcher\IEventDispatcher;
 use OCP\IAppConfig;
 use OCP\IL10N;
 use OCP\IRequest;
@@ -50,14 +52,17 @@ class DocusignController extends Controller {
 	 */
 	private $utilsService;
 
-	public function __construct($AppName,
+	public function __construct(
+		$AppName,
 		IRequest $request,
 		IAppConfig $appConfig,
 		IL10N $l,
 		IURLGenerator $urlGenerator,
 		DocusignAPIService $docusignAPIService,
 		UtilsService $utilsService,
-		?string $userId) {
+		private IEventDispatcher $eventDispatcher,
+		?string $userId,
+	) {
 		parent::__construct($AppName, $request);
 		$this->appConfig = $appConfig;
 		$this->l = $l;
@@ -102,9 +107,16 @@ class DocusignController extends Controller {
 		$signResult = $this->docusignAPIService->emailSignStandalone($fileId, $this->userId, $targetEmails, $targetUserIds);
 		if (isset($signResult['error'])) {
 			return new DataResponse($signResult, 401);
-		} else {
-			return new DataResponse($signResult);
 		}
+		$this->eventDispatcher->dispatchTyped(Operation::FileSentForSignature->event(
+			'File %s was sent to DocuSign for signature by %d recipients, including the users %s',
+			[
+				'fileId' => $fileId,
+				'recipientCount' => count($targetEmails) + count($targetUserIds),
+				'targetUserIds' => implode(', ', $targetUserIds),
+			],
+		));
+		return new DataResponse($signResult);
 	}
 
 	/**
@@ -124,6 +136,7 @@ class DocusignController extends Controller {
 			}
 		}
 		$result = [];
+		$changedKeys = array_keys($values);
 
 		if (isset($values['docusign_token'])) {
 			if ($values['docusign_token'] && $values['docusign_token'] !== '') {
@@ -134,7 +147,15 @@ class DocusignController extends Controller {
 				$this->appConfig->deleteKey(Application::APP_ID, 'docusign_user_account_id');
 				$this->appConfig->deleteKey(Application::APP_ID, 'docusign_token');
 				$this->appConfig->deleteKey(Application::APP_ID, 'docusign_refresh_token');
+				$changedKeys = array_diff($changedKeys, ['docusign_token']);
+				$this->eventDispatcher->dispatchTyped(Operation::AccountDisconnected->event('DocuSign account was disconnected'));
 			}
+		}
+		if ($changedKeys !== []) {
+			$this->eventDispatcher->dispatchTyped(Operation::AdminConfigUpdated->event(
+				'DocuSign admin settings were changed: %s',
+				['changedKeys' => implode(', ', $changedKeys)],
+			));
 		}
 
 		if (isset($result['error'])) {
@@ -184,6 +205,10 @@ class DocusignController extends Controller {
 
 				// get user info
 				$this->storeUserInfo($accessToken);
+				$this->eventDispatcher->dispatchTyped(Operation::AccountConnected->event(
+					'DocuSign account %s was connected',
+					['docusignUserEmail' => $this->appConfig->getValueString(Application::APP_ID, 'docusign_user_email', lazy: true)],
+				));
 				return new RedirectResponse(
 					$this->urlGenerator->linkToRoute('settings.AdminSettings.index', ['section' => Application::ADMIN_SETTINGS_SECTION])
 					. '?docusignToken=success'
