@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+## [4.3.0] - 2026-12-15
+
+### Added
+
+* Admin audit logging for DocuSign account connection, settings changes, and signature requests
+
+### Changed
+
+* Bumped max-version to Nextcloud 36
+* Multiple dependency and workflow updates
+* Add release relay CI job
+
 ## [4.2.0] - 2026-07-15
 
 ### Changed
