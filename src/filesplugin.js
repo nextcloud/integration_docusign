@@ -20,6 +20,8 @@ import {
 } from '@nextcloud/files'
 import DocuSignIcon from '../img/app-dark.svg'
 
+import '@nextcloud/dialogs/style.css'
+
 __webpack_nonce__ = getCSPNonce() // eslint-disable-line
 __webpack_public_path__ = linkTo('integration_docusign', 'js/') // eslint-disable-line
 
