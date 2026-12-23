@@ -34,6 +34,7 @@ OC.L10N.register(
     "Cancel" : "Utzi",
     "Request signature" : "Eskatu sinadura",
     "Who?" : "Nor?",
+    "Users or groups" : "Erabiltzaileak edo taldeak",
     "Impossible to get user/group/circle list" : "Ezin da erabiltzaile/talde/zirkulu zerrenda lortu",
     "No recommendations. Start typing." : "Gomendiorik ez. Hasi idazten."
 },
