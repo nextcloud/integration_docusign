@@ -7,10 +7,13 @@
     "OAuth access token refused" : "OAuth sarbide tokena ukatua izan da",
     "Connected accounts" : "Konektatutako kontuak",
     "DocuSign integration" : "DocuSign integrazioa",
+    "Let users sign files via DocuSign" : "Baimendu erabiltzaileei fitxategiak DocuSign bidez sinatzea",
+    "Sign files via DocuSign Service." : "Sinatu fitxategiak DocuSign Zerbitzuaren bidez.",
     "Successfully connected to DocuSign!" : "DocuSign-ekin konexioa ondo egin da!",
     "OAuth access token could not be obtained:" : "Ezin izan da OAuth sarbide tokena lortu:",
     "DocuSign admin options saved" : "DocuSign administratzaile aukerak ondo gorde dira",
     "Failed to save DocuSign admin options" : "DocuSign administratzaile aukerak gordetzeak huts egin du",
+    "For security reasons, please enter your client credentials again" : "Segurtasun-arrazoiengatik, sartu berriro zure bezero-kredentzialak",
     "Failed to save DocuSign OAuth state" : "DocuSign OAuth egoera gordetzeak huts egin du",
     "DocuSign is an electronic signature solution." : "DocuSign sinadura elektronikoentzako irtenbide bat da.",
     "If you want to use DocuSign, create an application in your DocuSign \"My Apps & Keys\" developer account settings and put the client ID (integration key) and secret below." : "DocuSign erabili nahi baduzu, sortu DocuSign aplikazioa zure garatzaile kontuaren \"Nire aplikazioak eta gakoak\" ezarpenetan eta jarri ID bezeroa (integrazio gakoa) eta sekretua behean.",
@@ -28,12 +31,14 @@
     "Request a signature via DocuSign" : "Eskatu sinadura DocuSign bidez",
     "Users or email addresses" : "Erabiltzaileak edo posta elektronikoak",
     "Nextcloud users or email addresses" : "Nextcloud erabiltzaileak edo posta elektronikoak",
+    "DocuSign workflow" : "DocuSign lan-fluxua",
     "Recipients will receive an email from DocuSign with a link to sign the document. You will be informed by email when the document has been signed by all recipients." : "Hartzaileek DocuSign bidez mezu elektronikoa jasoko dute dokumentua sinatzeko esteka batekin. Zuk e-posta bidez jasoko duzu abisua dokumetua hartzaile guztiek sinatzen dutenean.",
     "Cancel" : "Utzi",
     "Request signature" : "Eskatu sinadura",
     "Who?" : "Nor?",
     "Users or groups" : "Erabiltzaileak edo taldeak",
     "Impossible to get user/group/circle list" : "Ezin da erabiltzaile/talde/zirkulu zerrenda lortu",
-    "No recommendations. Start typing." : "Gomendiorik ez. Hasi idazten."
+    "No recommendations. Start typing." : "Gomendiorik ez. Hasi idazten.",
+    "Request signature with DocuSign" : "Eskatu sinadura DocuSign bidez"
 },"pluralForm" :"nplurals=2; plural=(n != 1);"
 }
