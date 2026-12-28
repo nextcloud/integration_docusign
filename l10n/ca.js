@@ -34,7 +34,7 @@ OC.L10N.register(
     "Users or email addresses" : "Usuaris o adreces electròniques",
     "Nextcloud users or email addresses" : "Usuaris de Nextcloud o adreces electròniques",
     "DocuSign workflow" : "Flux de treball de DocuSign",
-    "Recipients will receive an email from DocuSign with a link to sign the document. You will be informed by email when the document has been signed by all recipients." : "Els destinataris rebran un correu electrònic de DocuSign amb un enllaç per signar el document. Se us informarà per correu electrònic quan el document hagi estat signat per tots els destinataris.",
+    "Recipients will receive an email from DocuSign with a link to sign the document. You will be informed by email when the document has been signed by all recipients." : "Els destinataris rebran un correu electrònic de DocuSign amb un enllaç per a signar el document. Se us informarà per correu electrònic quan el document hagi estat signat per tots els destinataris.",
     "Cancel" : "Cancel·la",
     "Request signature" : "Sol·licitar signatura",
     "Who?" : "Qui?",
